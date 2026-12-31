@@ -28,4 +28,4 @@ Source code, unreleased model weights and training datasets are maintained separ
 
 Playing-strength improvements are evaluated against frozen reference builds and, when possible, independent engines. Research includes AI-assisted software development and testing. An experimental result is not treated as an official rating.
 
-For updates, follow the repository or watch the [Releases](../../releases) page.
+For updates, follow the repository or watch the [Releases](https://github.com/Cola968/blackthink-project/releases) page.
